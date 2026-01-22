@@ -1,0 +1,32 @@
+{
+  "intent2id": {
+    "appointment_booking": 0,
+    "cancel_or_reschedule_appointment": 1,
+    "check_application_status": 2,
+    "complaint_or_support_ticket": 3,
+    "document_upload_help": 4,
+    "fees_information": 5,
+    "payment_help": 6,
+    "requirements_information": 7,
+    "reset_password_login_help": 8,
+    "service_eligibility": 9,
+    "speak_to_agent": 10,
+    "start_new_application": 11,
+    "update_application_details": 12
+  },
+  "id2intent": {
+    "0": "appointment_booking",
+    "1": "cancel_or_reschedule_appointment",
+    "2": "check_application_status",
+    "3": "complaint_or_support_ticket",
+    "4": "document_upload_help",
+    "5": "fees_information",
+    "6": "payment_help",
+    "7": "requirements_information",
+    "8": "reset_password_login_help",
+    "9": "service_eligibility",
+    "10": "speak_to_agent",
+    "11": "start_new_application",
+    "12": "update_application_details"
+  }
+}
